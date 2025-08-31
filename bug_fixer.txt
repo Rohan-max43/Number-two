@@ -1,0 +1,3 @@
+I'm a file which will be used fix bug.
+
+Fix another bug.
