@@ -2,3 +2,6 @@ This is my file 1 here we disces our plan.
 
 Hello buddys. 
 After done the project we'll publish it Git/GitHub.
+
+# Find a bug add line 10.
+in line 10 found a bug and fixed. 

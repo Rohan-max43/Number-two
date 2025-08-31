@@ -7,4 +7,3 @@ add a search box.
 Client want to a footer note.
 
 Hello I found some bug in this file.
-
