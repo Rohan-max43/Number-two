@@ -1,6 +1,10 @@
+<<<<<<< HEAD
 this is my file 2. Here we write content for my code base.
 
 add new content.
 add a search box.
 
 Client want to a footer note.
+
+Hello I found some bug in this file.
+
